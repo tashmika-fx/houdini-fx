@@ -1,0 +1,46 @@
+site_name: Tashmika's FX Lab
+site_description: Tashmika's FX Lab is where I post my tip and tricks, techniques, hot takes and some of Rnds and reports related to Houdini and other softwares
+
+nav:
+  - Home: index.md
+  - Houdini:
+    - Overview: houdini/index.md
+    - Tips: 
+      - Overview: houdini/tips/index.md
+      - VEX: houdini/tips/vex/index.md
+
+theme:
+  name: material
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed
+  - admonition
+
+plugins:
+  - search
